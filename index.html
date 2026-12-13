@@ -298,6 +298,8 @@
     }
     .edu-icon svg { width: 22px; height: 22px; color: var(--gold); }
     .edu-body { flex: 1; }
+    .edu-institution a { color: inherit; }
+    .edu-institution a:hover { color: var(--blue); }
     .edu-institution {
       font-weight: 600;
       font-size: 1.05rem;
@@ -414,8 +416,16 @@
       border-radius: 100px;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      white-space: nowrap;
+      text-align: center;
+      max-width: 16rem;
     }
+    .research-meta {
+      font-size: 0.85rem;
+      color: var(--slate-400);
+      margin: -0.4rem 0 0.8rem;
+    }
+    .research-meta a { color: var(--blue); font-weight: 500; }
+    .research-meta a:hover { text-decoration: underline; }
     .research-status.ongoing { background: #fff7ed; color: #c2410c; }
     .research-status.completed { background: #dcfce7; color: #166534; }
     .research-bullets { list-style: none; margin-top: 0.6rem; }
@@ -805,11 +815,12 @@
         <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 00-.491 6.347A48.62 48.62 0 0112 20.904a48.62 48.62 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.636 50.636 0 00-2.658-.813A59.906 59.906 0 0112 3.493a59.903 59.903 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15v-3.75m0 0h-.008v.008H6.75V11.25z"/></svg>
       </div>
       <div class="edu-body">
-        <div class="edu-institution">Chittagong University of Engineering and Technology (CUET)</div>
+        <div class="edu-institution"><a href="https://cuet.ac.bd/" target="_blank">Chittagong University of Engineering and Technology (CUET)</a></div>
         <div class="edu-degree">B.Sc. in Electronics and Telecommunication Engineering (ETE)</div>
         <div class="edu-meta">
           <span>Feb 2020 – Aug 2025</span>
           <span>CGPA: 3.67 / 4.00</span>
+          <span>Class Rank: 17th of 58</span>
         </div>
         <div class="edu-courses">
           <strong>Coursework:</strong> VLSI, Digital Integrated Circuits, Microprocessor, Digital Logic Design, Electronics 1 &amp; 2, Programming Language, Data Structures &amp; Algorithms, OOP, Signal &amp; Systems, Digital Signal Processing, Digital Communications, Linear Algebra, Probability
@@ -827,6 +838,35 @@
         <div class="edu-meta">
           <span>Mar 2017 – Jul 2019</span>
           <span>GPA: 5.00 / 5.00</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="edu-card fade-in">
+      <div class="edu-icon">
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.7 5.5 6 .9-4.4 4.2 1 6L12 16.8 6.7 19.6l1-6L3.3 9.4l6-.9L12 3z"/></svg>
+      </div>
+      <div class="edu-body">
+        <div class="edu-institution">Technical Scholarship (Merit-Based), CUET</div>
+        <div class="edu-degree">Academic Honors</div>
+        <div class="edu-meta">
+          <span>Awarded for 7 semesters</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="edu-card fade-in">
+      <div class="edu-icon">
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.7 5.5 6 .9-4.4 4.2 1 6L12 16.8 6.7 19.6l1-6L3.3 9.4l6-.9L12 3z"/></svg>
+      </div>
+      <div class="edu-body">
+        <div class="edu-institution">IELTS</div>
+        <div class="edu-degree">English Language Proficiency</div>
+        <div class="edu-meta">
+          <span>Listening 7.5</span>
+          <span>Reading 7.5</span>
+          <span>Writing 6.5</span>
+          <span>Speaking 7.0</span>
         </div>
       </div>
     </div>
@@ -888,26 +928,41 @@
 
     <div class="research-card fade-in">
       <div class="research-header">
-        <div class="research-title">A Physics-Based Compact Model of Single-Barrier ECC-pMTJs for Energy-Efficient In-Memory Computing</div>
-        <span class="research-status ongoing">Ongoing</span>
+        <div class="research-title">A Physics-Based Compact Model of the Single-Barrier ECC-pMTJ for Energy-Efficient In-Memory Computing</div>
+        <span class="research-status ongoing">Preparing Journal Submission</span>
       </div>
+      <div class="research-meta">Supervisor: Arif Istiaque &nbsp;·&nbsp; <a href="https://doi.org/10.20944/preprints202612.0586.v1" target="_blank">Preprint DOI</a></div>
       <ul class="research-bullets">
-        <li>Developed a physics-based Verilog-A compact model of a single-barrier ECC-MTJ with coupled two-macrospin LLG dynamics, yielding an exact closed-form algebraic critical-current equation requiring no iterative solvers.</li>
-        <li>Demonstrated a 2.55&times; gain in thermal stability (&Delta;) and a 1.29&times; improvement in the figure of merit over a conventional SMTJ, enabling 22.4% less switching current in a 3.14&times; smaller area at iso-retention.</li>
-        <li>Validated bidirectional STT sequential reversal in Cadence Virtuoso SPICE at D = 20 nm, achieving &Delta; = 60 and I<sub>c0</sub> = 12.82 &micro;A with sub-1.5 ns write pulses at &plusmn;0.7 V in a 2T-1MTJ transmission gate configuration.</li>
-        <li>Benchmarked device performance in the NeuroSim+ in-memory computing framework, achieving a 33.2% reduction in total training latency and 27.5% lower write energy on the MNIST dataset.</li>
+        <li>Developed a Verilog-A compact model of a single-barrier ECC-pMTJ from coupled two-macrospin LLG dynamics, yielding a closed-form critical current with no iterative solver.</li>
+        <li>Identified a retention ceiling intrinsic to single-free-layer MTJs (&Delta; = 44.9) and showed the composite clears it by 1.19&times;, giving 21.9% less switching current in a 1.53&times; smaller junction at iso-retention.</li>
+        <li>Validated sequential STT reversal in Cadence Virtuoso on GPDK 90 nm at D = 17 nm, reaching &Delta; = 44.0 and I<sub>c0</sub> = 9.47 &micro;A at &plusmn;0.8 V.</li>
+        <li>Benchmarked in NeuroSim+ on MNIST: 20.5% lower read latency, 9.5% lower total latency, 8.5% lower write energy at comparable accuracy.</li>
       </ul>
     </div>
 
     <div class="research-card fade-in">
       <div class="research-header">
-        <div class="research-title">Hardware-Aware Bangla Vision-Language Model</div>
-        <span class="research-status completed">2025</span>
+        <div class="research-title">Evaluating Critical-Path Recovery from Pre-Routing Timing GNNs</div>
+        <span class="research-status ongoing">Submitted to ISQED 2027</span>
       </div>
+      <div class="research-meta">Supervisor: Arif Istiaque &nbsp;·&nbsp; <a href="https://doi.org/10.20944/preprints202612.0515.v2" target="_blank">Preprint DOI</a></div>
       <ul class="research-bullets">
-        <li><strong>Hardware-Aware Bangla VLM Architecture:</strong> Designed a parameter-efficient vision-language model combining a frozen CLIP ViT-B/32 encoder, a novel Weighted Patch Aggregation (WPA) projector, and a LoRA-adapted Bangla LLM decoder, reducing trainable parameters to a small fraction of the full model while preserving captioning capability.</li>
-        <li>Implemented structured pruning-aware and quantization-aware fine-tuning via a straight-through estimator, so trainable weights adapt to reduced vision-tower capacity and INT8-rounded representations before deployment; applied post-training INT8 dynamic quantization to the language decoder for CPU inference.</li>
-        <li>Built a full hardware evaluation pipeline profiling parameter count, FLOPs, latency, throughput, and memory footprint across baseline/pruned/quantized configurations, achieving an estimated 60% reduction in model size and ~1.5&times; lower CPU inference latency via INT8 post-training quantization; evaluated captioning quality via Cider, with a VQA extension underway for accuracy-based evaluation.</li>
+        <li>Built a label-consistent benchmark of 55,977 OpenSTA critical paths over 21 designs of the TimingPredict dataset (SkyWater 130 nm), using the dataset authors&rsquo; STA build with CRPR disabled, which alone changes the critical path on about 23% of endpoints.</li>
+        <li>Measured how often STA&rsquo;s critical path can be recovered from the predictions of TimingGCN and PreRoutGNN using a unateness-aware backtracking rule (95.5% from exact timing): 40.7% and 55.8% on 21,958 held-out endpoints, against 49.9% for pre-routing STA that ignores wires.</li>
+        <li>Showed that recovery collapses on long paths and at close decisions, and that arrival-time R<sup>2</sup> does not predict it. Both models rank endpoints much better than they recover paths. Also tested attribution and faithfulness with gradient saliency and feature masking.</li>
+      </ul>
+    </div>
+
+    <div class="research-card fade-in">
+      <div class="research-header">
+        <div class="research-title">Bangla OK-VQA: A Knowledge-Based VQA Benchmark and Retrieval-Augmented Framework (B.Sc. Thesis)</div>
+        <span class="research-status ongoing">Preparing for Submission to IEEE QPAIN</span>
+      </div>
+      <div class="research-meta">Supervisor: Dr. Md Saiful Islam</div>
+      <ul class="research-bullets">
+        <li>Built <strong>Bangla OK-VQA</strong>, to our knowledge the first outside-knowledge VQA dataset for Bangla: 4,690 human-annotated question&ndash;answer pairs over 933 images in ten knowledge categories, with image-disjoint, category-stratified splits to prevent leakage.</li>
+        <li>Designed <strong>BanglaMIRAGe</strong>, a retrieve-then-generate baseline that fuses CLIP image and BGE-M3 question embeddings into one query, searches ~485K FAISS-indexed Bangla Wikipedia passages with entropy-gated dual-stream retrieval and reranking, and compresses the evidence for a QLoRA-tuned TigerLLM-1B generator.</li>
+        <li>Reached 87.2% exact match, +5.6 points over the same generator with question-only retrieval; benchmarked InternVL3-2B, SmolVLM-2B and Qwen2-VL-2B, and used SHAP attribution to show retrieved evidence carries ~63% of the generator&rsquo;s input attribution.</li>
       </ul>
     </div>
   </div>
@@ -948,6 +1003,21 @@
     <h2 class="section-title fade-in" style="margin-top:-1.8rem; margin-bottom:2rem;">Key Projects</h2>
 
     <div class="projects-grid">
+
+      <div class="project-card fade-in">
+        <div class="project-top">
+          <div class="project-title">LIF-MNIST: Spiking Accelerator with an Unreliable Weight Memory</div>
+          <a href="https://github.com/Fariaz99cuet/HyBrid-Mem_SNN" target="_blank" class="project-github" aria-label="Source code">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+        </div>
+        <div class="project-tech">
+          <span>Verilog</span><span>Vivado</span><span>PyTorch</span><span>SNN</span>
+        </div>
+        <div class="project-desc">
+          Built a leaky integrate-and-fire spiking MNIST accelerator in Verilog (rate-coded spike inputs, classification by output spike count), trained in PyTorch with surrogate gradients and verified in Vivado against a bit-exact integer model. Modelled a hybrid reliable/unreliable weight memory by flipping low-order weight bits, showing that low-order bits tolerate errors while errors reaching the high and sign bits collapse accuracy.
+        </div>
+      </div>
 
       <div class="project-card fade-in">
         <div class="project-top">
@@ -1058,6 +1128,10 @@
         <h4>EDA &amp; Software</h4>
         <div class="skill-tags">
           <span class="skill-tag">Cadence Virtuoso</span>
+          <span class="skill-tag">Cadence SKILL</span>
+          <span class="skill-tag">NeuroSim+</span>
+          <span class="skill-tag">OpenSTA</span>
+          <span class="skill-tag">Vivado</span>
           <span class="skill-tag">MATLAB</span>
           <span class="skill-tag">Quartus</span>
           <span class="skill-tag">CISCO Packet Tracer</span>
@@ -1068,6 +1142,8 @@
       <div class="skill-group">
         <h4>ML Libraries</h4>
         <div class="skill-tags">
+          <span class="skill-tag">PyTorch</span>
+          <span class="skill-tag">FAISS</span>
           <span class="skill-tag">NumPy</span>
           <span class="skill-tag">Pandas</span>
           <span class="skill-tag">Matplotlib</span>
@@ -1189,6 +1265,7 @@
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.586 0c-1.326 0-2.4 1.074-2.4 2.4s1.074 2.4 2.4 2.4 2.4-1.074 2.4-2.4S20.912 0 19.586 0zm-7.343 7.2c-4.418 0-8 3.582-8 8s3.582 8 8 8 8-3.582 8-8-3.582-8-8-8zm0 13.6c-3.09 0-5.6-2.51-5.6-5.6s2.51-5.6 5.6-5.6 5.6 2.51 5.6 5.6-2.51 5.6-5.6 5.6z"/></svg>
       </a>
     </div>
+    <div class="footer-copy" style="margin-bottom:0.4rem;">9/C West Jatrabari, Faridabad-1331, Dhaka, Bangladesh</div>
     <div class="footer-copy">&copy; 2026 Md. Fariaz Islam. All rights reserved.</div>
   </div>
 </footer>
